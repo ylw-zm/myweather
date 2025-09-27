@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">My Weather</string>
+
+    <!--  底部栏选项文字  -->
+    <string name="title_a">天气</string>
+    <string name="title_b">未来</string>
+    <string name="title_c">定位</string>
+    <string name="title_d">记录</string>
+</resources>

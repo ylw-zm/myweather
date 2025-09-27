@@ -1,0 +1,19 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        // 仓库列表
+        google()
+        mavenCentral()
+        // 阿里云镜像
+        maven { url 'https://maven.aliyun.com/repository/central' }
+    }
+}
+rootProject.name = "My Weather"
+include ':app'

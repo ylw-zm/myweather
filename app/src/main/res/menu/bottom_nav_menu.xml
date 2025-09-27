@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--菜单文件-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_a"
+        android:icon="@drawable/selector_ic_a"
+        android:title="@string/title_a" />
+    <item android:id="@+id/menu_b"
+        android:icon="@drawable/selector_ic_b"
+        android:title="@string/title_b" />
+    <item android:id="@+id/menu_c"
+        android:icon="@drawable/selector_ic_c"
+        android:title="@string/title_c" />
+    <item android:id="@+id/menu_d"
+        android:icon="@drawable/selector_ic_d"
+        android:title="@string/title_d" />
+</menu>
